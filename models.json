@@ -1,0 +1,140 @@
+{
+  "catalogUrl": "https://raw.githubusercontent.com/kyawhtut-cu/atsy-keyboard-catalog-muse/master/models.json",
+  "catalogVersion": 1,
+  "minAppVersion": "1.0.1",
+  "models": [
+    {
+      "approxSize": "95 MB",
+      "engine": "conformer",
+      "files": [
+        {
+          "name": "model.safetensors",
+          "sha256": "d4d6b5b69c804db6043f3fc322c4e53f1996b274a55a0f7b260d15db812c541a",
+          "sizeBytes": 95056552,
+          "url": "https://huggingface.co/freococo/myanmar_asr/resolve/main/model.safetensors"
+        },
+        {
+          "name": "vocab.json",
+          "sha256": "5154e188dec1e665f0d6411f003ba91bbdf62757f45c5188f39d018e058a4e8e",
+          "sizeBytes": 60989,
+          "url": "https://huggingface.co/freococo/myanmar_asr/resolve/main/vocab.json"
+        },
+        {
+          "name": "cmvn.json",
+          "sha256": "cfa0f98140520bebee2580fc440c7a72cb9149a20b0003546bf037540388de0a",
+          "sizeBytes": 3845,
+          "url": "https://huggingface.co/freococo/myanmar_asr/resolve/main/cmvn.json"
+        }
+      ],
+      "id": "myanmar_asr",
+      "kind": "asr",
+      "languages": [
+        "my"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/freococo/myanmar_asr",
+      "name": "Myanmar ASR (Conformer)",
+      "sourceUrl": "https://huggingface.co/freococo/myanmar_asr",
+      "summary": "Small and fast Burmese-only model. Runs natively, nothing else to install.",
+      "version": "1"
+    },
+    {
+      "approxSize": "850 MB",
+      "engine": "raj-small",
+      "files": [
+        {
+          "name": "Raj-0.6B-Q8_0.gguf",
+          "sha256": "eb8b09623dcd0e6d135c7f119e8504b66edbeeacd5f961c014ac76974fc3b70a",
+          "sizeBytes": 639442816,
+          "url": "https://huggingface.co/aungzaythant/Raj-0.6B/resolve/main/gguf/Raj-0.6B-Q8_0.gguf"
+        },
+        {
+          "name": "mmproj-Raj-0.6B-Q8_0.gguf",
+          "sha256": "a940a9645e849d1456c0c6e6297e902907794d8422014759f3d28593904fcab9",
+          "sizeBytes": 207941216,
+          "url": "https://huggingface.co/aungzaythant/Raj-0.6B/resolve/main/gguf/mmproj-Raj-0.6B-Q8_0.gguf"
+        }
+      ],
+      "id": "raj-0.6b-gguf",
+      "kind": "asr",
+      "languages": [
+        "my",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/aungzaythant/Raj-0.6B",
+      "name": "Raj 0.6B (Qwen3-ASR)",
+      "sourceUrl": "https://huggingface.co/aungzaythant/Raj-0.6B",
+      "summary": "Compact Burmese + English model with word spacing. Lighter and faster; best for everyday dictation.",
+      "version": "1"
+    },
+    {
+      "approxSize": "2.2 GB",
+      "engine": "raj-large",
+      "files": [
+        {
+          "name": "Raj-1.7B-Q8_0.gguf",
+          "sha256": "7888844eb4b5f7a7d6123d07255cf93b6f35671abd2d4da13a557fc125ffd180",
+          "sizeBytes": 1834422144,
+          "url": "https://huggingface.co/aungzaythant/Raj-1.7B/resolve/main/gguf/Raj-1.7B-Q8_0.gguf"
+        },
+        {
+          "name": "mmproj-Raj-1.7B-Q8_0.gguf",
+          "sha256": "1345a70dda8fc0b4d7984961d6c5ad868d7d47cf91d3f7f963b30f218fbf16ba",
+          "sizeBytes": 348336480,
+          "url": "https://huggingface.co/aungzaythant/Raj-1.7B/resolve/main/gguf/mmproj-Raj-1.7B-Q8_0.gguf"
+        }
+      ],
+      "id": "raj-1.7b-gguf",
+      "kind": "asr",
+      "languages": [
+        "my",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/aungzaythant/Raj-1.7B",
+      "name": "Raj 1.7B (Qwen3-ASR)",
+      "sourceUrl": "https://huggingface.co/aungzaythant/Raj-1.7B",
+      "summary": "Larger Burmese + English model with word spacing. More accurate, slower; best on Apple Silicon.",
+      "version": "1"
+    },
+    {
+      "approxSize": "1.4 GB",
+      "engine": "nara",
+      "files": [
+        {
+          "name": "model.safetensors",
+          "sha256": "a0331ce32e2d9951fe4ba91394865b156b714e58e8843be071b9da593acc0576",
+          "sizeBytes": 1302245636,
+          "url": "https://huggingface.co/YeeNyunn/nara-sar/resolve/main/model.safetensors"
+        },
+        {
+          "name": "sar.json",
+          "sha256": "2ccd3f72f3db378ec2a2749d99ed8e28e532a356d8ed0ab634c2962f75852571",
+          "sizeBytes": 185781,
+          "url": "https://huggingface.co/YeeNyunn/nara-sar/resolve/main/sar.json"
+        },
+        {
+          "name": "language.lm",
+          "sha256": "a3d35159009285b32973acbfea40ebc1dd03df71032b83119217f255d4ce3558",
+          "sizeBytes": 83704940,
+          "url": "https://huggingface.co/YeeNyunn/nara-sar/resolve/main/language.lm"
+        }
+      ],
+      "id": "nara-sar",
+      "kind": "asr",
+      "languages": [
+        "my",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-sar",
+      "name": "Nara SAR",
+      "sourceUrl": "https://huggingface.co/YeeNyunn/nara-sar",
+      "summary": "Burmese + English, with a language model and Burmese spelling rules. Powered by Nara SAR.",
+      "version": "1"
+    }
+  ],
+  "notes": "Remote model catalog for ATSY Keyboard (fork of SagarTan). Hosted in the separate PUBLIC repo kyawhtut-cu/atsy-keyboard-catalog-muse (this file at repo root as models.json), so the app can fetch it anonymously; the app code repo kyawhtut-cu/atsy-keyboard-muse stays private. The app fetches this file on launch and merges it over its bundled catalog, so a new model appears in Settings > Models without an app update. Per-file sha256 values below were taken from the Hugging Face API on 2026-12-08 (LFS oid = SHA-256 of file content; small non-LFS files were downloaded and hashed with sha256sum). Re-verify them before a release if the upstream repo has changed.",
+  "updatedAt": "2026-12-08"
+}
