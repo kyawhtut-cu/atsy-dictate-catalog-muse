@@ -133,8 +133,128 @@
       "sourceUrl": "https://huggingface.co/YeeNyunn/nara-sar",
       "summary": "Burmese + English, with a language model and Burmese spelling rules. Powered by Nara SAR.",
       "version": "1"
+    },
+    {
+      "approxSize": "181 MB",
+      "engine": "nara",
+      "files": [
+        {
+          "name": "encoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/shoon/encoder.onnx"
+        },
+        {
+          "name": "decoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/shoon/decoder.onnx"
+        },
+        {
+          "name": "voice.json",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/shoon/voice.json"
+        }
+      ],
+      "id": "nara-mini-shoon",
+      "kind": "tts",
+      "languages": [
+        "my",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "name": "Shoon",
+      "sourceUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "summary": "Nara Mini v1 voice. Reads Burmese and English mixed in one voice.",
+      "version": "1"
+    },
+    {
+      "approxSize": "181 MB",
+      "engine": "nara",
+      "files": [
+        {
+          "name": "encoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/thazin/encoder.onnx"
+        },
+        {
+          "name": "decoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/thazin/decoder.onnx"
+        },
+        {
+          "name": "voice.json",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/thazin/voice.json"
+        }
+      ],
+      "id": "nara-mini-thazin",
+      "kind": "tts",
+      "languages": [
+        "my",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "name": "Thazin",
+      "sourceUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "summary": "Nara Mini v1 voice. Reads Burmese and English mixed in one voice.",
+      "version": "1"
+    },
+    {
+      "approxSize": "181 MB",
+      "engine": "nara",
+      "files": [
+        {
+          "name": "encoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/ko-banyar/encoder.onnx"
+        },
+        {
+          "name": "decoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/ko-banyar/decoder.onnx"
+        },
+        {
+          "name": "voice.json",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/ko-banyar/voice.json"
+        }
+      ],
+      "id": "nara-mini-ko-banyar",
+      "kind": "tts",
+      "languages": [
+        "my",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "name": "Ko Banyar",
+      "sourceUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "summary": "Nara Mini v1 voice. Reads Burmese and English mixed in one voice.",
+      "version": "1"
+    },
+    {
+      "approxSize": "181 MB",
+      "engine": "nara",
+      "files": [
+        {
+          "name": "encoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/htet-myat/encoder.onnx"
+        },
+        {
+          "name": "decoder.onnx",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/htet-myat/decoder.onnx"
+        },
+        {
+          "name": "voice.json",
+          "url": "https://huggingface.co/YeeNyunn/nara-mini-v1/resolve/main/onnx/htet-myat/voice.json"
+        }
+      ],
+      "id": "nara-mini-htet-myat",
+      "kind": "tts",
+      "languages": [
+        "my",
+        "en"
+      ],
+      "license": "Apache-2.0",
+      "licenseUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "name": "Htet Myat",
+      "sourceUrl": "https://huggingface.co/YeeNyunn/nara-mini-v1",
+      "summary": "Nara Mini v1 voice. Reads Burmese and English mixed in one voice.",
+      "version": "1"
     }
   ],
-  "notes": "Remote model catalog for ATSY Dictate (fork of SagarTan). Hosted in the separate PUBLIC repo kyawhtut-cu/atsy-keyboard-catalog-muse (this file at repo root as models.json), so the app can fetch it anonymously; the app code repo kyawhtut-cu/atsy-keyboard-muse stays private. The app fetches this file on launch and merges it over its bundled catalog, so a new model appears in Settings > Models without an app update. Per-file sha256 values below were taken from the Hugging Face API on 2026-12-08 (LFS oid = SHA-256 of file content; small non-LFS files were downloaded and hashed with sha256sum). Re-verify them before a release if the upstream repo has changed.",
-  "updatedAt": "2026-12-08"
+  "notes": "Remote model catalog for ATSY Dictate (fork of SagarTan). Hosted in the separate PUBLIC repo kyawhtut-cu/atsy-keyboard-catalog-muse (this file at repo root as models.json), so the app can fetch it anonymously; the app code repo kyawhtut-cu/atsy-keyboard-muse stays private. The app fetches this file on launch and merges it over its bundled catalog, so a new model appears in Settings > Models without an app update. Per-file sha256 values below were taken from the Hugging Face API on 2026-12-08 (LFS oid = SHA-256 of file content; small non-LFS files were downloaded and hashed with sha256sum). Re-verify them before a release if the upstream repo has changed. The four `tts` entries (Nara Mini v1 voices) carry no sizeBytes/sha256 yet — their per-file sizes/hashes are not verified, so the app downloads them unverified until those are added.",
+  "updatedAt": "2026-12-09"
 }
