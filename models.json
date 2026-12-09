@@ -26,7 +26,7 @@
           "url": "https://huggingface.co/freococo/myanmar_asr/resolve/main/cmvn.json"
         }
       ],
-      "id": "myanmar_asr",
+      "id": "myanmar-asr",
       "kind": "asr",
       "languages": [
         "my"
@@ -36,7 +36,8 @@
       "name": "Myanmar ASR (Conformer)",
       "sourceUrl": "https://huggingface.co/freococo/myanmar_asr",
       "summary": "Small and fast Burmese-only model. Runs natively, nothing else to install.",
-      "version": "1"
+      "version": "1",
+      "recommended": true
     },
     {
       "approxSize": "850 MB",
