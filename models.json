@@ -1,5 +1,5 @@
 {
-  "catalogUrl": "https://raw.githubusercontent.com/kyawhtut-cu/atsy-keyboard-catalog-muse/master/models.json",
+  "catalogUrl": "https://raw.githubusercontent.com/kyawhtut-cu/atsy-dictate-catalog-muse/master/models.json",
   "catalogVersion": 1,
   "minAppVersion": "1.0.1",
   "models": [
@@ -256,6 +256,6 @@
       "version": "1"
     }
   ],
-  "notes": "Remote model catalog for ATSY Dictate (fork of SagarTan). Hosted in the separate PUBLIC repo kyawhtut-cu/atsy-keyboard-catalog-muse (this file at repo root as models.json), so the app can fetch it anonymously; the app code repo kyawhtut-cu/atsy-keyboard-muse stays private. The app fetches this file on launch and merges it over its bundled catalog, so a new model appears in Settings > Models without an app update. Per-file sha256 values below were taken from the Hugging Face API on 2026-12-08 (LFS oid = SHA-256 of file content; small non-LFS files were downloaded and hashed with sha256sum). Re-verify them before a release if the upstream repo has changed. The four `tts` entries (Nara Mini v1 voices) carry no sizeBytes/sha256 yet — their per-file sizes/hashes are not verified, so the app downloads them unverified until those are added.",
+  "notes": "Remote model catalog for ATSY Dictate (fork of SagarTan). Hosted in the separate PUBLIC repo kyawhtut-cu/atsy-dictate-catalog-muse (this file at repo root as models.json), so the app can fetch it anonymously; the app code repo kyawhtut-cu/atsy-dictate-muse stays private. The app fetches this file on launch and uses it as the only catalog (no built-in entries), so a new model appears in Models without an app update; the last fetched copy is kept on the Mac for offline use. Per-file sha256 values below were taken from the Hugging Face API on 2026-12-08 (LFS oid = SHA-256 of file content; small non-LFS files were downloaded and hashed with sha256sum). Re-verify them before a release if the upstream repo has changed. The four `tts` entries (Nara Mini v1 voices) carry no sizeBytes/sha256 yet — their per-file sizes/hashes are not verified, so the app downloads them unverified until those are added.",
   "updatedAt": "2026-12-09"
 }
