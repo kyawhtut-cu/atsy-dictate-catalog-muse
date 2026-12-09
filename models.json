@@ -33,7 +33,7 @@
       ],
       "license": "Apache-2.0",
       "licenseUrl": "https://huggingface.co/freococo/myanmar_asr",
-      "name": "Myanmar ASR (Conformer)",
+      "name": "Myanmar ASR1 (Conformer)",
       "sourceUrl": "https://huggingface.co/freococo/myanmar_asr",
       "summary": "Small and fast Burmese-only model. Runs natively, nothing else to install.",
       "version": "1"
